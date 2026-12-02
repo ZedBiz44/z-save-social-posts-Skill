@@ -1,6 +1,6 @@
 # Jack's reference configuration
 
-Mary's working deployment as reported when this skill was built (2026-10-19).
+Historical handover setup reported on 2026-10-19, with current filing guidance below. This file is not proof of live scheduler or tool behavior.
 New agents: copy this pattern and substitute your own platform access and
 destinations. IDs below are Jack's — do not reuse them for another
 principal.
@@ -12,6 +12,17 @@ platform has the same access. Verify tools, account, schema and destinations
 before use. Adapt when verified capabilities differ; retain the useful history.
 No live re-test of Mary's setup was performed during Cody's shared-skill edit.
 
+## Current ZedBiz Filing Guidance
+
+Read [Mary-Daily-Operations](https://app.notion.com/p/42aa3e33d581802fb96fda5e1ad0c5d1) for the current reported setup and the live Record SOP for filing policy. The older commands, IDs and workarounds below are handover context; verify them before execution.
+
+- The current reported watch is hourly and includes authorized unfiltered All-saves intake as well as Mary-Muse collections. Do not create a second watcher or change its schedule from this reference.
+- Quick Swipes codes are optional indefinitely; existing codes stay. Saved source examples use Reference; discovery pulls use Review. Never write Needs Review merely from the historical configuration.
+- Compare the normalized source permalink, not savable_id alone. Trailing-slash normalization must preserve meaningful source identity.
+- Use the approved browser fallback for substantive comments missing from the API, or report the gap.
+- Three or more distinct entries about a verified subject trigger searching for and reusing or creating a useful subject record under the common SOP. That substantive record gets a code or Edith handoff; the original swipes do not require codes.
+- Copy authorized material into Knowledge-Library collections with source links and preserve original swipes. No automatic synchronization, sign-up, database rename or fleet deployment is implied.
+
 ## Inboxes (rule 1 intake)
 
 | Platform | Inbox | How it's checked |
@@ -19,7 +30,7 @@ No live re-test of Mary's setup was performed during Cody's shared-skill edit.
 | Facebook | "Mary-Muse" saves collection (`10166201774963939`) | `facebook-cli saved list --collection-id`, diff `savable_id` |
 | Instagram | "Mary-Muse" saved collection (`1908821377191493`) on marketingjackz (`17841426345262753`) | `instagram-cli saved-posts --collection-id`, diff media IDs |
 
-A cron (`mary-muse-collection-watch`, every 4h) runs the full workflow on
+Historical cron (`mary-muse-collection-watch`, reported every 4h in October) ran the full workflow on
 both inboxes. State file tracks handled IDs:
 `.../hidden_files/saves/mary-muse-state.json`.
 
@@ -28,7 +39,7 @@ both inboxes. State file tracks handled IDs:
 - **Knowledge base:** Notion database Marketing-Swipes
   (`collection://cf9da23e-8817-4c26-ae51-73e1e727e456`).
   Platform = where posted, Source = Social-Media. Inbox items file as
-  Reference; raw pulls file as Needs Review for triage.
+  Reference; raw pulls now use Review from the live schema, not the old Needs Review label.
 - **Personal notes:** Evernote notebook Jack-Personal
   (`1d07b1a2-7361-441d-8749-b93983b86b3d`). One inbox notebook; the
   existing tag system (`!`-time, `.`-category, `@`-place) does the sorting.
@@ -69,7 +80,7 @@ both inboxes. State file tracks handled IDs:
 ## People records (Notion)
 
 Author linking uses the People database; records must exist first and are
-created only with Jack's OK. Known: Jeff J Hunter
+created only within Jack's authorization, including the approved three-or-more related entries workflow when identity and useful facts are verified. Known: Jeff J Hunter
 (`3fda3e33-d581-8102-981e-c3ba0cc6a915`), Jonathan Mast
 (`3fda3e33-d581-819c-9ffc-c4b48a471f8b`).
 
