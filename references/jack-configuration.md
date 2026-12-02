@@ -17,7 +17,7 @@ No live re-test of Mary's setup was performed during Cody's shared-skill edit.
 Read [Mary-Daily-Operations](https://app.notion.com/p/42aa3e33d581802fb96fda5e1ad0c5d1) for the current reported setup and the live Record SOP for filing policy. The older commands, IDs and workarounds below are handover context; verify them before execution.
 
 - The current reported watch is hourly and includes authorized unfiltered All-saves intake as well as Mary-Muse collections. Do not create a second watcher or change its schedule from this reference.
-- Quick Swipes codes are optional indefinitely; existing codes stay. Saved source examples use Reference; discovery pulls use Review. Never write Needs Review merely from the historical configuration.
+- Quick-Swipes codes are optional indefinitely; existing codes stay. Saved source examples use Reference; discovery pulls use Review. Never write Needs Review merely from the historical configuration.
 - Compare the normalized source permalink, not savable_id alone. Trailing-slash normalization must preserve meaningful source identity.
 - Use the approved browser fallback for substantive comments missing from the API, or report the gap.
 - Three or more distinct entries about a verified subject trigger searching for and reusing or creating a useful subject record under the common SOP. That substantive record gets a code or Edith handoff; the original swipes do not require codes.
