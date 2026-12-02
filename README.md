@@ -4,6 +4,13 @@ This repository holds the z-save-social-posts skill: save social media
 posts to a knowledge base or personal notes, with video download,
 transcription and Drive archiving.
 
+## Maintained Notion SOP
+
+- [z-save-social-posts-Skill-SOP](https://app.notion.com/p/3fea3e33d581802695d6f279a802055e)
+
+Notion maintains the operating SOP; this repository maintains the skill files and supporting resources. Read the complete current skill folder, including the references required by the task. GitHub publication does not prove installation or a live runtime test.
+
+
 ## Purpose
 
 Give any agent a repeatable way to file social posts worth keeping —
