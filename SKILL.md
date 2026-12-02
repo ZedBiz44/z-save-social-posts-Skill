@@ -46,6 +46,14 @@ Use one primary note in Notion or Evernote, linked to its media in Drive.
 Read live destination schemas and existing tags; preserve attribution and
 keep personal material in its approved personal home with appropriate access.
 
+## ZedBiz Filing
+
+For ZedBiz, read the live [Record SOP](https://app.notion.com/p/38ca3e33d58180319f0eeada4cf5d5fc) and the publishing skill's [Quick Swipes rules](https://github.com/ZedBiz44/z-notion-knowledge-publish-Skill/blob/main/references/quick-swipes.md). Quick Swipes codes are optional indefinitely; preserve existing codes and do not send uncoded swipes to Edith. Use the live destination's fields and Reference for saved examples or Review for discovery pulls. Description is optional and states what the item is; Purpose states why it was saved.
+
+Normalize source permalinks for duplicate checks; include unfiltered saved items when that intake is authorized, not only collection items. When substantive comments are inaccessible through the API, use an approved browser session if available and authorized; otherwise state the coverage gap. Three or more distinct entries about one verified subject trigger searching for and reusing or creating its useful subject record. Link authors through People. Knowledge-Library collections copy authorized material with source links and preserve original swipes. Substantive records outside Quick Swipes need normal codes or the authorized outside-agent handoff.
+
+A saved ad and its linked sales page are distinct sources when Jack's filing instruction covers both. Saving a free offer is not permission to subscribe; ask for that specific sign-up. Do not change a schedule or claim a live run merely because its reference setup describes one.
+
 ## Platform intake: adapt, don't assume
 
 Every platform gets surveyed before intake. See
